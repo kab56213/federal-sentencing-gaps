@@ -70,7 +70,7 @@ District adds 2.6 points of R² overall. That sounds small, but it is a large ef
 
 For an otherwise identical case, sentences run from about 35% below the national average in a 10th-percentile district to 22% above it in a 90th-percentile district, a 1.9× gap. At the extremes, Northern California sentences the same case about 60% below average and West Texas about 50% above. For drug trafficking alone (15,788 cases), the 90th-to-10th-percentile gap is 2.1×.
 
-![District effects vs prosecutor-sponsored reductions](../results/district_effects_chart.png)
+![District effects vs prosecutor-sponsored reductions](../results/district_effects_chart.svg)
 
 The districts that sentence shortest are those where prosecutors most often move for a sentence below the range (correlation −0.68). In West Texas, 3% of cases get a prosecutor-sponsored reduction; in Southern California, 68%. Virginia's two districts sit on either side of average: Eastern Virginia +3%, Western Virginia −20%. Full district results are in `district_effects.csv`.
 
@@ -119,3 +119,5 @@ These gaps match the Sentencing Commission's own [2023 Demographic Differences r
 - **Probation counted as zero months.** Log(1 + months) keeps those cases but treats all non-prison sentences alike.
 
 Next: (1) add FY2019–FY2024 to track district gaps over time, (2) separate immigration and drug cases, where fast-track and cooperation matter most, (3) build an interactive district dashboard, (4) use JUSTFAIR to estimate judge effects.
+
+**Publication note:** The linked visualization is recreated from the archived district-level CSV. See [methodology notes](METHODOLOGY_NOTES.md) for qualifications concerning the transformed outcome and causal interpretation.
